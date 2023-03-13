@@ -1,1 +1,0 @@
-# check out field editor (checkout manager for woocommerce). 
