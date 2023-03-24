@@ -5,5 +5,9 @@ gitfetch && git rebase originr / main
 # permission pour éditer les ficher 
 ls -al
 sudo chown www-data:www-data -R checkout/
+
+// pour upgrade ubbuntu .  
+sudo apt-get update && sudo apt-get upgrade 
+
  
  
