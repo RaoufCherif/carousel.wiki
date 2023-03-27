@@ -11,5 +11,11 @@ sudo apt-get update && sudo apt-get upgrade
 
 ### pour forcer le pull 
 sudo git reset --hard origin/main
+
+### serveur distant serinity
+ssh -t ubuntu@51.75.125.60 -p 55555
+
+### deboger sur le serveur 
+docker compose logs -f --tails wordpress 
  
  
