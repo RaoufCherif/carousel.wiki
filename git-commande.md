@@ -21,4 +21,5 @@ docker compose logs -f --tails wordpress
 ### git commit avec un nano 
 `git commit --amend`
  
- 
+ ### git stash pour garder les changement en local 
+`git stash -u`
