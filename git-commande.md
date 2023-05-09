@@ -17,5 +17,8 @@ ssh -t ubuntu@51.75.125.60 -p 55555
 
 ### deboger sur le serveur 
 docker compose logs -f --tails wordpress 
+
+### git commit avec un nano 
+`git commit --amend`
  
  
